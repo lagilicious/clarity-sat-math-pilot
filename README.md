@@ -1,4 +1,3 @@
-﻿# Clarity Squared (Clarity²) — Hosted Sample
+# Clarity� Multi-Exam Hosted Pilot
 
-Static web pilot deployment ($headSha).
-No proprietary source code or credentials are published in this repository.
+Static build deployed from verified pilot commit 0265059.
