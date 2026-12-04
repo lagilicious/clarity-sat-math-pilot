@@ -1,4 +1,4 @@
-import{c as t}from"./BrandWordmark-DGOwWufW.js";/**
+import{c as t}from"./BrandWordmark-CrAhnwJL.js";/**
  * @license lucide-react v0.469.0 - ISC
  *
  * This source code is licensed under the ISC license.
