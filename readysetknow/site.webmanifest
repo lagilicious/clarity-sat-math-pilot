@@ -1,0 +1,25 @@
+{
+  "id": "./?program=hub",
+  "name": "ReadySetKnow",
+  "short_name": "ReadySetKnow",
+  "description": "Exam practice and step-by-step learning.",
+  "start_url": "./?program=hub",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F7F9FC",
+  "theme_color": "#0B1F3B",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
